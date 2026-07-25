@@ -1,0 +1,16 @@
+{
+  "name": "educopilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EduCopilot - Trợ lý số thông minh đồng hành cùng giáo viên",
+  "scripts": {
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "build": "npm run build --prefix frontend"
+  }
+}
